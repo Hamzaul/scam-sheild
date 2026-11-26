@@ -5,35 +5,33 @@ env/
 .venv/
 ENV/
 
-# Python Cache Files
+# Python Cache
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Jupyter Notebook Checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
-# Environment Variables / Secrets
+# Environment Variables
 .env
 .env.*
 !.env.example
 
-# Streamlit
+# Streamlit Secrets
 .streamlit/secrets.toml
 
-# IDE Settings
+# IDE
 .vscode/
 .idea/
 
-# OS Generated Files
+# OS Files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Logs
+# Logs and Temporary Files
 *.log
-
-# Temporary Files
 *.tmp
 *.bak
 
@@ -42,7 +40,11 @@ build/
 dist/
 *.egg-info/
 
-# Testing and Coverage
+# Testing
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Project-specific exclusions
+data/raw/
+models/transformer/
